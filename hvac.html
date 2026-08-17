@@ -216,6 +216,52 @@
   .calc-cta .btn{width:100%;max-width:480px;}
   @media(max-width:560px){.result-grid{grid-template-columns:1fr;gap:18px;}.calc{padding:30px 22px;}}
 
+  /* ===== LIVE PROJECTS ===== */
+  #live-projects{background:linear-gradient(180deg,var(--bg) 0%,var(--bg-2) 100%);}
+  .project-card{
+    position:relative;max-width:960px;margin:0 auto;
+    background:var(--card);
+    border:1px solid rgba(0,212,170,.35);
+    border-radius:20px;padding:36px;
+    box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 0 1px rgba(0,212,170,.08),0 0 40px rgba(0,212,170,.12);
+    transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s var(--ease);
+  }
+  .project-card:hover{
+    transform:translateY(-6px);
+    border-color:rgba(0,212,170,.7);
+    box-shadow:0 40px 100px rgba(0,0,0,.6),0 0 60px rgba(0,212,170,.25);
+  }
+  .pc-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:22px;}
+  .pc-live{display:inline-flex;align-items:center;gap:8px;background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.4);color:#86efac;font-size:12.5px;font-weight:800;padding:6px 13px;border-radius:999px;letter-spacing:.05em;}
+  .pc-live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulseProj 1.8s ease-in-out infinite;}
+  @keyframes pulseProj{0%,100%{box-shadow:0 0 0 0 rgba(34,197,94,.6);}50%{box-shadow:0 0 0 7px rgba(34,197,94,0);}}
+  .pc-tag{display:inline-flex;align-items:center;background:rgba(255,107,53,.12);border:1px solid rgba(255,107,53,.35);color:#ffb89a;font-size:12.5px;font-weight:700;padding:6px 13px;border-radius:999px;}
+  .pc-title{font-size:clamp(22px,3vw,28px);font-weight:800;letter-spacing:-.02em;line-height:1.2;margin-bottom:14px;color:#fff;}
+  .pc-desc{color:var(--muted);font-size:15.5px;line-height:1.7;margin-bottom:26px;max-width:760px;white-space:pre-line;}
+  .pc-sub{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:14px;}
+  .pc-checklist{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-bottom:28px;}
+  .pc-check{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:#dbe4f3;font-weight:500;}
+  .pc-check svg{flex-shrink:0;margin-top:2px;}
+  .pc-tech{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px;}
+  .pc-tech span{background:rgba(0,212,170,.1);border:1px solid rgba(0,212,170,.3);color:#7ef0d6;font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:8px;}
+  .pc-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:30px;}
+  .pc-metric{background:rgba(255,255,255,.03);border:1px solid var(--border);border-radius:14px;padding:20px 14px;text-align:center;transition:border-color .3s var(--ease),background .3s var(--ease);}
+  .project-card:hover .pc-metric{border-color:rgba(0,212,170,.3);background:rgba(0,212,170,.04);}
+  .pc-metric .m-num{font-size:clamp(24px,3.5vw,32px);font-weight:900;color:var(--orange);line-height:1;text-shadow:0 0 24px rgba(255,107,53,.3);}
+  .pc-metric .m-label{font-size:12.5px;color:var(--muted);margin-top:8px;font-weight:500;line-height:1.3;}
+  .pc-cta{display:block;width:100%;text-align:center;}
+  .pc-note{text-align:center;color:var(--muted-2);font-size:13px;margin-top:12px;}
+  @media(max-width:600px){
+    .project-card{padding:26px 20px;}
+    .pc-metrics{grid-template-columns:repeat(3,1fr);gap:8px;}
+    .pc-metric{padding:16px 6px;}
+    .pc-metric .m-num{font-size:20px;}
+    .pc-metric .m-label{font-size:11px;}
+  }
+  @media(max-width:380px){
+    .pc-metrics{grid-template-columns:repeat(2,1fr);}
+  }
+
   /* Final CTA */
   #cta{text-align:center;background:radial-gradient(700px 400px at 50% 0%,rgba(255,107,53,.2),transparent 60%),radial-gradient(500px 300px at 20% 100%,rgba(0,212,170,.10),transparent 60%),var(--bg-2);}
   #cta h2{max-width:680px;margin-left:auto;margin-right:auto;}
@@ -384,6 +430,68 @@
   </div>
 </section>
 
+<!-- LIVE PROJECTS -->
+<section id="live-projects">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Our Work</div>
+      <h2>Our Work — Live Projects</h2>
+      <p>Real systems we have built and deployed for service businesses.</p>
+    </div>
+
+    <article class="project-card reveal">
+      <div class="pc-top">
+        <span class="pc-live">LIVE</span>
+        <span class="pc-tag">HVAC Industry</span>
+      </div>
+
+      <h3 class="pc-title">Arctic Pro HVAC — Automated Lead Capture System</h3>
+
+      <p class="pc-desc">A fully deployed lead capture and automated follow-up system for an Atlanta-based HVAC company.
+
+Customers submit service requests through a branded form and receive an instant confirmation. The business owner gets a formatted lead notification with full job details within 60 seconds — even at 2AM.</p>
+
+      <div class="pc-sub">What was built</div>
+      <div class="pc-checklist">
+        <div class="pc-check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Branded service request form (7 fields)</div>
+        <div class="pc-check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Instant customer confirmation email</div>
+        <div class="pc-check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Owner lead notification with details table</div>
+        <div class="pc-check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Emergency service priority detection</div>
+        <div class="pc-check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Automated Google Sheets lead tracking</div>
+        <div class="pc-check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Mobile-responsive HVAC landing page</div>
+        <div class="pc-check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> 24/7 automated coverage</div>
+      </div>
+
+      <div class="pc-tech">
+        <span>Make Automation</span>
+        <span>Google Sheets</span>
+        <span>Gmail API</span>
+        <span>HTML/CSS/JS</span>
+        <span>Lead Capture</span>
+        <span>Email Automation</span>
+      </div>
+
+      <div class="pc-metrics">
+        <div class="pc-metric">
+          <div class="m-num" data-pj-prefix="&lt; " data-pj-suffix="s" data-pj-target="60">&lt; 60s</div>
+          <div class="m-label">Lead Response Time</div>
+        </div>
+        <div class="pc-metric">
+          <div class="m-num" data-pj-static="true">24/7</div>
+          <div class="m-label">Automated Coverage</div>
+        </div>
+        <div class="pc-metric">
+          <div class="m-num" data-pj-suffix="%" data-pj-target="100">100%</div>
+          <div class="m-label">Leads Captured</div>
+        </div>
+      </div>
+
+      <a class="btn btn-primary pc-cta" href="https://elitebotstudios-dot.github.io/arctic-pro-hvac-demo/" target="_blank" rel="noopener noreferrer">View Live Project →</a>
+      <p class="pc-note">Click to see the real working system</p>
+    </article>
+  </div>
+</section>
+
 <!-- HOW IT WORKS -->
 <section id="how">
   <div class="container">
@@ -507,6 +615,7 @@
     </div>
   </div>
 </section>
+
 
 <!-- FINAL CTA -->
 <section id="cta">
@@ -709,6 +818,41 @@
     try{sessionStorage.setItem('ebs_bar_dismissed','1');}catch(e){}
   });
   try{ if(sessionStorage.getItem('ebs_bar_dismissed')==='1') dismissed=true; }catch(e){}
+
+  // ---- Live project metric count-up ----
+  var pjNums = document.querySelectorAll('.m-num[data-pj-target]');
+  function pjFinal(el){
+    var t = parseFloat(el.getAttribute('data-pj-target'));
+    var p = el.getAttribute('data-pj-prefix') || '';
+    var s = el.getAttribute('data-pj-suffix') || '';
+    return p + Math.round(t) + s;
+  }
+  function pjAnimate(el){
+    if(el.getAttribute('data-pj-done')==='1') return;
+    el.setAttribute('data-pj-done','1');
+    if(reduceMotion){ el.textContent = pjFinal(el); return; }
+    var target = parseFloat(el.getAttribute('data-pj-target'));
+    var prefix = el.getAttribute('data-pj-prefix') || '';
+    var suffix = el.getAttribute('data-pj-suffix') || '';
+    var dur = 1200, start = null;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts-start)/dur,1);
+      var e = 1 - Math.pow(1-p,3);
+      el.textContent = prefix + Math.round(target*e) + suffix;
+      if(p < 1) requestAnimationFrame(step);
+      else el.textContent = prefix + Math.round(target) + suffix;
+    }
+    requestAnimationFrame(step);
+  }
+  if('IntersectionObserver' in window){
+    var pio = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ pjAnimate(en.target); pio.unobserve(en.target); } });
+    },{threshold:0.5});
+    pjNums.forEach(function(el){ pio.observe(el); });
+  } else {
+    pjNums.forEach(function(el){ el.textContent = pjFinal(el); el.setAttribute('data-pj-done','1'); });
+  }
 })();
 </script>
 </body>
